@@ -1,0 +1,17 @@
+# Spring Boot build artifacts
+target/
+build/
+out/
+
+# IDE files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Sensitive configuration files
+backend/src/main/resources/application.properties
+
+# macOS files
+.DS_Store

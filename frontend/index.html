@@ -1,0 +1,41 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Upload System</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- 登录界面 -->
+    <div class="login-container" id="login-container">
+      <div class="login-box">
+        <h2>Employee Login</h2>
+        <div id="error-message" class="error-message"></div>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="loginButton">Login</button>
+        <button id="registerButton" class="register-button" style="margin-top: 10px">点击注册</button>
+      </div>
+    </div>
+    
+    <!-- 上传 Post 界面 -->
+    <div class="upload-container" id="upload-container" style="display:none;">
+      <div class="upload-box">
+        <h2>Create New Post</h2>
+        <input type="text" id="title" placeholder="Post Title">
+        <textarea id="description" placeholder="Post Description"></textarea>
+        <input type="file" id="file" accept="audio/*">
+        <button id="postButton">Submit Post</button>
+      </div>
+      
+      <div class="audio-list">
+        <h2>Audio List</h2>
+        <ul id="audioList"></ul>
+      </div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
